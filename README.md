@@ -17,7 +17,7 @@
   Our team id is [`96969Y`](https://www.robotevents.com/teams/VRC/96969Y), and our website is [`here`](https://mariochao.github.io/vex-pas1/).
 
 # Extra
-  First Version: [`Mario Version`](https://github.com/lucas-chang-lab/PushBack-96969Y/blob/main/README.md?plain=1)
+  First Version: [`Mario Version`]([https://github.com/lucas-chang-lab/PushBack-96969Y/blob/main/README.md?plain=1](https://github.com/lucas-chang-lab/PushBack-96969Y))
 
 ## Resources
   Here's some tools that we used during our robot's development.
